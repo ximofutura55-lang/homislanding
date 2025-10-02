@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vende Automatizaciones IA | Gana Hasta 225€/Venta | AIHOMIS PROJECT</title>
+    <meta name="description" content="Conviértete en partner oficial y revende 4 automatizaciones premium con IA. Comisión del 25%, sin crear producto ni dar soporte. Solo 20€/mes. ⚡ 50 plazas disponibles.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #E5E7EB;
+            background: #0F172A;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            border-radius: 0.5rem;
+            font-weight: 700;
+            font-size: 1.125rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #F97316 0%, #FB923C 100%);
+            color: white;
+            box-shadow: 0 10px 40px rgba(249, 115, 22, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 50px rgba(249, 115, 22, 0.6);
+        }
+        
+        /* Urgency Bar */
+        .urgency-bar {
+            background: linear-gradient(135deg, #DC2626 0%, #F97316 100%);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-weight: 700;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            font-size: 1rem;
+            box-shadow: 0 4px 20px rgba(220, 38, 38, 0.5);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1E1B4B 0%, #0F172A 100%);
+            position: relative;
+            padding: 8rem 0 10rem;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(124, 58, 237, 0.15) 0%, transparent 70%);
+            top: -400px;
+            right: -200px;
+            animation: pulse 8s ease-in-out infinite;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.1) 0%, transparent 70%);
+            bottom: -300px;
+            left: -100px;
+            animation: pulse 10s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(249, 115, 22, 0.15);
+            border: 2px solid #F97316;
+            padding: 0.75rem 2rem;
+            border-radius: 3rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            color: #FB923C;
+            backdrop-filter: blur(10px);
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #FFFFFF 0%, #A78BFA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero .subheadline {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            color: #94A3B8;
+            line-height: 1.7;
+        }
+        
+        .hero-cta {
+            margin-top: 2rem;
+        }
+        
+        .hero-cta small {
+            display: block;
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+            color: #FCA5A5;
+            font-weight: 600;
+        }
+        
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(124, 58, 237, 0.1);
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            border-radius: 1rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #FB923C;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.95rem;
+            color: #94A3B8;
+        }
+        
+        /* Value Proposition Section */
+        .value-prop {
+            padding: 6rem 0;
+            background: #1E293B;
+        }
+        
+        .section-title {
+            font-size: 3rem;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #FFFFFF 0%, #A78BFA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.3rem;
+            color: #94A3B8;
+            margin-bottom: 4rem;
+        }
+        
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .value-card {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 2.5rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .value-card:hover {
+            border-color: #7C3AED;
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(124, 58, 237, 0.3);
+            background: rgba(30, 41, 59, 0.8);
+        }
+        
+        .value-card .icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+        
+        .value-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #FFFFFF;
+        }
+        
+        .value-card p {
+            color: #94A3B8;
+            line-height: 1.7;
+        }
+        
+        /* Automations Showcase */
+        .automations {
+            padding: 6rem 0;
+            background: #0F172A;
+        }
+        
+        .automations-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .automation-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(15, 23, 42, 0.9) 100%);
+            border-radius: 1rem;
+            padding: 2.5rem;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .automation-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #7C3AED, #F97316);
+        }
+        
+        .automation-card:hover {
+            transform: translateY(-5px);
+            border-color: #7C3AED;
+            box-shadow: 0 20px 60px rgba(124, 58, 237, 0.4);
+        }
+        
+        .automation-tag {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: linear-gradient(135deg, #F97316, #FB923C);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .automation-card .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .automation-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #FFFFFF;
+        }
+        
+        .automation-card p {
+            color: #94A3B8;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+        
+        .automation-ideal {
+            background: rgba(124, 58, 237, 0.1);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin: 1rem 0;
+            border-left: 3px solid #7C3AED;
+        }
+        
+        .automation-ideal strong {
+            color: #A78BFA;
+            font-size: 0.9rem;
+        }
+        
+        .automation-ideal span {
+            color: #CBD5E1;
+            font-size: 0.9rem;
+        }
+        
+        .automation-pricing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 1.5rem 0;
+            padding: 1.5rem;
+            background: rgba(249, 115, 22, 0.1);
+            border-radius: 0.75rem;
+            border: 1px solid rgba(249, 115, 22, 0.3);
+        }
+        
+        .automation-pricing div {
+            text-align: center;
+        }
+        
+        .automation-pricing strong {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 900;
+        }
+        
+        .price-client strong {
+            color: #94A3B8;
+        }
+        
+        .price-commission strong {
+            color: #FB923C;
+        }
+        
+        .automation-pricing small {
+            color: #64748B;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .automation-roi {
+            background: rgba(16, 185, 129, 0.1);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+        
+        .automation-roi strong {
+            color: #34D399;
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, #1E1B4B 0%, #312E81 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .benefits::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.15) 0%, transparent 70%);
+            top: -200px;
+            left: -100px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 0.75rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(249, 115, 22, 0.5);
+            transform: translateX(5px);
+        }
+        
+        .benefit-item .check {
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #F97316, #FB923C);
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .benefit-item h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #FFFFFF;
+        }
+        
+        .benefit-item p {
+            font-size: 0.95rem;
+            color: #CBD5E1;
+        }
+        
+        .benefits-cta {
+            text-align: center;
+            margin-top: 4rem;
+            position: relative;
+            z-index: 10;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 6rem 0;
+            background: #1E293B;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .testimonial-card {
+            background: rgba(30, 41, 59, 0.5);
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            border-color: #7C3AED;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(124, 58, 237, 0.3);
+        }
+        
+        .testimonial-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #7C3AED, #2563EB);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            font-weight: 700;
+        }
+        
+        .testimonial-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+            color: #FFFFFF;
+        }
+        
+        .testimonial-info p {
+            font-size: 0.9rem;
+            color: #64748B;
+        }
+        
+        .testimonial-rating {
+            color: #F97316;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .testimonial-quote {
+            font-style: italic;
+            color: #CBD5E1;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        
+        .testimonial-metric {
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.2) 0%, rgba(249, 115, 22, 0.2) 100%);
+            padding: 1rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            font-weight: 700;
+            color: #FB923C;
+            border: 1px solid rgba(249, 115, 22, 0.3);
+        }
+        
+        /* Calculator Section */
+        .calculator {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 100%);
+        }
+        
+        .calculator-container {
+            max-width: 800px;
+            margin: 3rem auto;
+            background: rgba(30, 41, 59, 0.5);
+            padding: 3rem;
+            border-radius: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+        
+        .slider-container {
+            margin: 2rem 0;
+        }
+        
+        .slider-label {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: #E5E7EB;
+        }
+        
+        input[type="range"] {
+            width: 100%;
+            height: 10px;
+            border-radius: 5px;
+            background: rgba(124, 58, 237, 0.3);
+            outline: none;
+            -webkit-appearance: none;
+        }
+        
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F97316, #FB923C);
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.5);
+        }
+        
+        input[type="range"]::-moz-range-thumb {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #F97316, #FB923C);
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 4px 15px rgba(249, 115, 22, 0.5);
+        }
+        
+        .calculator-result {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: rgba(124, 58, 237, 0.1);
+            border-radius: 1rem;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+        
+        .calculator-result h3 {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #FB923C 0%, #F97316 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 1rem 0;
+            font-weight: 900;
+        }
+        
+        .calculator-result p {
+            font-size: 1.2rem;
+            color: #CBD5E1;
+        }
+        
+        .calculator-disclaimer {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.85rem;
+            color: #64748B;
+        }
+        
+        /* Pricing Section */
+        .pricing {
+            padding: 6rem 0;
+            background: #1E293B;
+        }
+        
+        .pricing-card {
+            max-width: 600px;
+            margin: 3rem auto;
+            background: rgba(30, 41, 59, 0.8);
+            border-radius: 1.5rem;
+            padding: 3rem;
+            border: 2px solid #7C3AED;
+            box-shadow: 0 30px 80px rgba(124, 58, 237, 0.4);
+            position: relative;
+        }
+        
+        .pricing-badge {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #F97316, #FB923C);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 30px rgba(249, 115, 22, 0.5);
+        }
+        
+        .pricing-price {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .pricing-price .old-price {
+            text-decoration: line-through;
+            color: #64748B;
+            font-size: 1.5rem;
+        }
+        
+        .pricing-price .current-price {
+            font-size: 5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #A78BFA 0%, #7C3AED 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .pricing-price .period {
+            color: #94A3B8;
+            font-size: 1.3rem;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        
+        .pricing-features li {
+            padding: 1rem 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #E5E7EB;
+        }
+        
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .pricing-features li::before {
+            content: '✓';
+            color: #F97316;
+            font-weight: 900;
+            font-size: 1.5rem;
+            width: 30px;
+            height: 30px;
+            background: rgba(249, 115, 22, 0.2);
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .pricing-urgency {
+            text-align: center;
+            color: #FCA5A5;
+            font-weight: 700;
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        
+        .pricing-guarantee {
+            text-align: center;
+            color: #34D399;
+            margin-top: 1.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 6rem 0;
+            background: #0F172A;
+        }
+        
+        .faq-container {
+            max-width: 900px;
+            margin: 3rem auto;
+        }
+        
+        .faq-item {
+            background: rgba(30, 41, 59, 0.5);
+            margin-bottom: 1rem;
+            border-radius: 0.75rem;
+            overflow: hidden;
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            border-color: #7C3AED;
+        }
+        
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            color: #E5E7EB;
+        }
+        
+        .faq-question:hover {
+            background: rgba(124, 58, 237, 0.1);
+            color: #A78BFA;
+        }
+        
+        .faq-question::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: #F97316;
+            font-weight: 700;
+        }
+        
+        .faq-item.active .faq-question::after {
+            content: '−';
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            color: #94A3B8;
+            display: none;
+            line-height: 1.8;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        /* Final CTA */
+        .final-cta {
+            padding: 8rem 0;
+            background: linear-gradient(135deg, #1E1B4B 0%, #312E81 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-cta::before {
+            content: '🚀';
+            position: absolute;
+            font-size: 20rem;
+            opacity: 0.03;
+            top: -100px;
+            right: -100px;
+            animation: float 10s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(30px) rotate(5deg); }
+        }
+        
+        .final-cta h2 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #FFFFFF 0%, #A78BFA 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .final-cta p {
+            font-size: 1.4rem;
+            margin-bottom: 3rem;
+            color: #CBD5E1;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .final-cta .btn {
+            position: relative;
+            z-index: 10;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #0F172A;
+            color: #64748B;
+            padding: 4rem 0 2rem;
+            border-top: 1px solid rgba(124, 58, 237, 0.2);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-column h4 {
+            color: #E5E7EB;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 0.75rem;
+        }
+        
+        .footer-column a {
+            color: #94A3B8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-column a:hover {
+            color: #F97316;
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #7C3AED, #F97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-description {
+            color: #64748B;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(124, 58, 237, 0.2);
+            border-radius: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+        
+        .social-links a:hover {
+            background: #7C3AED;
+            transform: translateY(-3px);
+            border-color: #7C3AED;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(124, 58, 237, 0.2);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero .subheadline {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .value-grid,
+            .benefits-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .automations-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Urgency Bar -->
+    <div class="urgency-bar">
+        ⏰ QUEDAN 23/50 PLAZAS DISPONIBLES | Próxima apertura en 60 días
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    🏆 Programa Exclusivo de Partners
+                </div>
+                <h1>Gana Hasta 225€ Por Venta Sin Crear Ningún Producto</h1>
+                <p class="subheadline">Revende 4 automatizaciones con IA mientras nosotros nos encargamos del desarrollo, implementación y soporte técnico. Tú solo cierras ventas.</p>
+                <div class="hero-cta">
+                    <a href="#pricing" class="btn btn-primary">CONSEGUIR MI PLAZA - 20€/MES</a>
+                    <small>⚡ Solo 50 plazas disponibles | Sin permanencia</small>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">25%</span>
+                        <span class="stat-label">Comisión por venta</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">150-225€</span>
+                        <span class="stat-label">Por cada venta</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">2-4 días</span>
+                        <span class="stat-label">Implementación</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-prop">
+        <div class="container">
+            <h2 class="section-title">El Negocio Perfecto Para Vendedores</h2>
+            <p class="section-subtitle">Sin riesgos, sin inventario, sin complicaciones técnicas</p>
+            
+            <div class="value-grid">
+                <div class="value-card">
+                    <span class="icon">🎯</span>
+                    <h3>Tú Solo Vendes</h3>
+                    <p>Usa tus habilidades comerciales para encontrar clientes que necesiten automatización. El resto lo hacemos nosotros.</p>
+                </div>
+                <div class="value-card">
+                    <span class="icon">⚙️</span>
+                    <h3>Nosotros Implementamos</h3>
+                    <p>Nuestro equipo técnico configura y entrega la automatización en 2-4 días. Sin que toques una línea de código.</p>
+                </div>
+                <div class="value-card">
+                    <span class="icon">💰</span>
+                    <h3>Cobras el 25%</h3>
+                    <p>Ganas entre 150€ y 225€ por cada venta. Más ingresos recurrentes del soporte técnico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Automations Catalog -->
+    <section class="automations" id="automations">
+        <div class="container">
+            <h2 class="section-title">4 Automatizaciones Listas Para Vender</h2>
+            <p class="section-subtitle">Productos con demanda probada y ROI garantizado para tus clientes</p>
+            
+            <div class="automations-grid">
+                <!-- Automation 1 -->
+                <div class="automation-card">
+                    <span class="automation-tag">MÁS VENDIDO</span>
+                    <span class="icon">💬</span>
+                    <h3>Chatbot Atención Cliente 24/7</h3>
+                    <p>Responde automáticamente consultas por WhatsApp, Telegram y Messenger. Detecta palabras clave, guarda conversaciones en Google Sheets y deriva casos complejos a humanos.</p>
+                    
+                    <div class="automation-ideal">
+                        <strong>Ideal para:</strong> <span>E-commerce, Restaurantes, Clínicas, Tiendas online</span>
+                    </div>
+                    
+                    <div class="automation-pricing">
+                        <div class="price-client">
+                            <small>Precio cliente</small>
+                            <strong>800€</strong>
+                        </div>
+                        <div class="price-commission">
+                            <small>Tu comisión</small>
+                            <strong>200€</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="automation-roi">
+                        <strong>📈 ROI:</strong> Se paga solo en 6 semanas ahorrando 15h semanales
+                    </div>
+                </div>
+
+                <!-- Automation 2 -->
+                <div class="automation-card">
+                    <span class="automation-tag">IMPLEMENTACIÓN RÁPIDA</span>
+                    <span class="icon">📱</span>
+                    <h3>Programador Automático de RRSS</h3>
+                    <p>El cliente programa posts en Google Sheets y el sistema publica automáticamente en LinkedIn, Twitter e Instagram en los horarios exactos programados.</p>
+                    
+                    <div class="automation-ideal">
+                        <strong>Ideal para:</strong> <span>Agencias marketing, Coaches, Creadores de contenido, Marcas pequeñas</span>
+                    </div>
+                    
+                    <div class="automation-pricing">
+                        <div class="price-client">
+                            <small>Precio cliente</small>
+                            <strong>600€</strong>
+                        </div>
+                        <div class="price-commission">
+                            <small>Tu comisión</small>
+                            <strong>150€</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="automation-roi">
+                        <strong>📈 ROI:</strong> Ahorra 8h mensuales + elimina olvidos y errores
+                    </div>
+                </div>
+
+                <!-- Automation 3 -->
+                <div class="automation-card">
+                    <span class="automation-tag">ALTO ROI</span>
+                    <span class="icon">🎯</span>
+                    <h3>Sistema de Captura y Seguimiento de Leads</h3>
+                    <p>Email automático de bienvenida, clasificación de leads calientes/tibios/fríos, seguimientos programados días 1, 3 y 7. Nunca más pierdas un cliente potencial.</p>
+                    
+                    <div class="automation-ideal">
+                        <strong>Ideal para:</strong> <span>Coaches, Consultores, Agencias B2B, Freelancers, Infoproductos</span>
+                    </div>
+                    
+                    <div class="automation-pricing">
+                        <div class="price-client">
+                            <small>Precio cliente</small>
+                            <strong>750€</strong>
+                        </div>
+                        <div class="price-commission">
+                            <small>Tu comisión</small>
+                            <strong>187€</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="automation-roi">
+                        <strong>📈 ROI:</strong> Aumenta conversión 30-40% con seguimiento sistemático
+                    </div>
+                </div>
+
+                <!-- Automation 4 -->
+                <div class="automation-card">
+                    <span class="automation-tag">MÁXIMA COMISIÓN</span>
+                    <span class="icon">💰</span>
+                    <h3>Gestor Automático de Facturas y Cobros</h3>
+                    <p>Envío automático de facturas, recordatorios antes del vencimiento, actualización de estado, notificaciones de pago y reportes mensuales. Acaba con los impagos.</p>
+                    
+                    <div class="automation-ideal">
+                        <strong>Ideal para:</strong> <span>Autónomos, Freelancers, Agencias, Consultores independientes</span>
+                    </div>
+                    
+                    <div class="automation-pricing">
+                        <div class="price-client">
+                            <small>Precio cliente</small>
+                            <strong>900€</strong>
+                        </div>
+                        <div class="price-commission">
+                            <small>Tu comisión</small>
+                            <strong>225€</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="automation-roi">
+                        <strong>📈 ROI:</strong> Reduce días de cobro 15-20 días mejorando flujo de caja
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Todo Lo Que Incluye Tu Plaza de Partner</h2>
+            <p class="section-subtitle">Por solo 20€/mes sin permanencia</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Catálogo de 4 Automatizaciones Premium</h4>
+                        <p>Productos validados con alta demanda listos para vender</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Mini-Curso Completo (7 Módulos - 2.5h)</h4>
+                        <p>De prospección a cierre de venta paso a paso</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Biblioteca de Templates</h4>
+                        <p>Emails, scripts de venta, propuestas personalizables</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Calculadora de ROI Personalizable</h4>
+                        <p>Muestra a tus clientes el retorno exacto de inversión</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Comunidad Privada + Reunión Mensual</h4>
+                        <p>Network con otros partners y masterclasses exclusivas</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Certificado de Partner Oficial</h4>
+                        <p>Aumenta tu credibilidad ante clientes potenciales</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Dashboard de Seguimiento Personal</h4>
+                        <p>Trackea tus ventas y comisiones en tiempo real</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Actualizaciones Mensuales</h4>
+                        <p>Nuevos agentes IA, cursos y mejoras constantes</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="check">✓</div>
+                    <div>
+                        <h4>Soporte Técnico Para Tus Clientes</h4>
+                        <p>Nosotros resolvemos todas las dudas técnicas</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="benefits-cta">
+                <a href="#pricing" class="btn btn-primary">QUIERO SER PARTNER - 20€/MES</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Partners Que Ya Están Ganando</h2>
+            <p class="section-subtitle">Resultados reales de personas como tú</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">CM</div>
+                        <div class="testimonial-info">
+                            <h4>Carlos M.</h4>
+                            <p>26 años - Barcelona</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"Cerré mi primera venta a los 5 días de entrar. Un restaurante que necesitaba el chatbot. 200€ de comisión sin tocar una línea de código. En 2 meses ya recuperé la inversión x10."</p>
+                    <div class="testimonial-metric">💰 3.200€ en 2 meses</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">LS</div>
+                        <div class="testimonial-info">
+                            <h4>Laura S.</h4>
+                            <p>24 años - Madrid</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"Soy diseñadora freelance y muchos clientes me pedían 'automatizar cosas'. Ahora les vendo estas soluciones sin saber programar. El curso es oro puro para detectar necesidades."</p>
+                    <div class="testimonial-metric">🎯 5 ventas en el primer mes</div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">DR</div>
+                        <div class="testimonial-info">
+                            <h4>David R.</h4>
+                            <p>29 años - Valencia</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"Lo mejor es la comunidad. Entre todos compartimos estrategias de prospección. La semana pasada vendí el gestor de facturas a 2 consultores del mismo networking. 450€ en un día."</p>
+                    <div class="testimonial-metric">🚀 450€ en un solo día</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="calculator">
+        <div class="container">
+            <h2 class="section-title">Calcula Tu Potencial de Ingresos</h2>
+            <p class="section-subtitle">Ajusta cuántas ventas crees que puedes cerrar al mes</p>
+            
+            <div class="calculator-container">
+                <div class="slider-container">
+                    <div class="slider-label">Ventas mensuales: <strong id="sales-count">3</strong></div>
+                    <input type="range" min="1" max="10" value="3" id="sales-slider">
+                </div>
+                
+                <div class="calculator-result">
+                    <p>Ingresos mensuales estimados:</p>
+                    <h3 id="monthly-income">562€</h3>
+                    <p id="yearly-income">6.750€ al año</p>
+                </div>
+                
+                <p class="calculator-disclaimer">* Cálculo basado en comisión promedio de 187€/venta. Resultados pueden variar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Consigue Tu Plaza de Partner</h2>
+            <p class="section-subtitle">Acceso completo sin permanencia</p>
+            
+            <div class="pricing-card">
+                <div class="pricing-badge">🔥 OFERTA DE LANZAMIENTO</div>
+                
+                <div class="pricing-price">
+                    <div class="old-price">59€</div>
+                    <div class="current-price">20€</div>
+                    <div class="period">/mes - Sin permanencia</div>
+                </div>
+                
+                <ul class="pricing-features">
+                    <li>Catálogo de 4 Automatizaciones Premium</li>
+                    <li>Mini-Curso Completo (7 Módulos - 2.5h)</li>
+                    <li>Biblioteca de Templates</li>
+                    <li>Calculadora de ROI</li>
+                    <li>Comunidad Privada + Reunión Mensual</li>
+                    <li>Certificado de Partner Oficial</li>
+                    <li>Dashboard de Seguimiento</li>
+                    <li>Actualizaciones Mensuales</li>
+                    <li>Soporte Técnico Incluido</li>
+                </ul>
+                
+                <a href="https://buy.stripe.com/test_XXXXXXXXXXXX" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">CONSEGUIR MI PLAZA AHORA</a>
+                
+                <p class="pricing-urgency">⚠️ Quedan 23/50 plazas disponibles</p>
+                <p class="pricing-guarantee">✅ Garantía de 14 días - Si no cierras ninguna venta, te devolvemos el dinero</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">¿Necesito conocimientos técnicos para vender estas automatizaciones?</div>
+                    <div class="faq-answer">No. El mini-curso te enseña todo lo necesario para identificar clientes ideales, presentar el producto y cerrar ventas. La implementación técnica la hacemos nosotros completamente.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Cómo funciona el pago de comisiones?</div>
+                    <div class="faq-answer">Cobras el 25% de cada venta directamente del cliente (tú gestionas tu propia facturación) o podemos pagarte nosotros mensualmente según prefieras. Lo configuramos en tu onboarding.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Cuánto tiempo tarda la implementación para mi cliente?</div>
+                    <div class="faq-answer">Entre 2-4 días laborables según la automatización. El cliente recibe actualizaciones diarias y tú tienes visibilidad completa del progreso en tu dashboard personal.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Qué pasa si mi cliente tiene problemas técnicos?</div>
+                    <div class="faq-answer">Nuestro equipo de soporte se encarga de todas las consultas técnicas de tus clientes. Tú solo haces la venta, nosotros nos ocupamos del resto. Está incluido en tu membresía.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Puedo vender en mi propio país/idioma?</div>
+                    <div class="faq-answer">Sí, trabajamos con partners en toda España y Latinoamérica. Los materiales están en español y las automatizaciones funcionan en cualquier país.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Hay límite de ventas que puedo hacer?</div>
+                    <div class="faq-answer">No hay límites. Cuantas más ventas cierres, más ganas. Algunos partners hacen 10-15 ventas mensuales generando más de 2.000€ en comisiones.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Puedo cancelar mi membresía cuando quiera?</div>
+                    <div class="faq-answer">Sí, sin permanencia. Puedes cancelar cuando quieras desde tu dashboard. Sigues teniendo acceso hasta el final del mes pagado.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Por qué solo 50 plazas?</div>
+                    <div class="faq-answer">Para garantizar calidad en el soporte, onboarding personalizado y atención en la comunidad. Abrimos nuevas plazas cada 60 días.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>¿Listo Para Convertir Tu Habilidad de Venta en Ingresos Reales?</h2>
+            <p>Únete a los 27 partners que ya están generando ingresos extra vendiendo automatizaciones con IA</p>
+            <a href="#pricing" class="btn btn-primary">SÍ, QUIERO MI PLAZA - 20€/MES</a>
+            <p style="margin-top: 1.5rem; font-size: 1rem;">🔒 Pago seguro con Stripe | ⚡ Acceso inmediato</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">AIHOMIS PROJECT</div>
+                    <p class="footer-description">Programa de partners para revender automatizaciones con IA. Sin producto propio, sin complicaciones técnicas.</p>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/company/aihomis-project" target="_blank">in</a>
+                        <a href="https://twitter.com/aihomisproject" target="_blank">𝕏</a>
+                        <a href="https://instagram.com/aihomisproject" target="_blank">IG</a>
+                        <a href="https://youtube.com/@aihomisproject" target="_blank">YT</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="#automations">Catálogo de Automatizaciones</a></li>
+                        <li><a href="#benefits">Qué Incluye</a></li>
+                        <li><a href="#pricing">Precios</a></li>
+                        <li><a href="#calculator">Calculadora de ROI</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#value-prop">Cómo Funciona</a></li>
+                        <li><a href="#testimonials">Casos de Éxito</a></li>
+                        <li><a href="#faq">Preguntas Frecuentes</a></li>
+                        <li><a href="https://blog.aihomisproject.com">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Legal y Contacto</h4>
+                    <ul>
+                        <li><a href="https://aihomisproject.com/terminos">Términos y Condiciones</a></li>
+                        <li><a href="https://aihomisproject.com/privacidad">Política de Privacidad</a></li>
+                        <li><a href="https://aihomisproject.com/cookies">Política de Cookies</a></li>
+                        <li><a href="mailto:partners@aihomisproject.com">partners@aihomisproject.com</a></li>
+                        <li><a href="https://wa.me/34600123456">WhatsApp: +34 600 123 456</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 AIHOMIS PROJECT. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Calculator functionality
+        const slider = document.getElementById('sales-slider');
+        const salesCount = document.getElementById('sales-count');
+        const monthlyIncome = document.getElementById('monthly-income');
+        const yearlyIncome = document.getElementById('yearly-income');
+        
+        const avgCommission = 187; // Promedio de comisiones
+        
+        slider.addEventListener('input', function() {
+            const sales = this.value;
+            const monthly = sales * avgCommission;
+            const yearly = monthly * 12;
+            
+            salesCount.textContent = sales;
+            monthlyIncome.textContent = monthly.toLocaleString('es-ES') + '€';
+            yearlyIncome.textContent = yearly.toLocaleString('es-ES') + '€ al año';
+        });
+        
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all items
+                faqItems.forEach(i => i.classList.remove('active'));
+                
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
